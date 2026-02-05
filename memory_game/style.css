@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #0a0914;
+}
+
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(4, 120px);
+    gap: 15px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.card {
+    width: 120px;
+    height: 120px;
+    background-color: #1e90ff;
+    color: white;
+    font-size: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.card.flipped {
+    background-color: white;
+    color: black;
+    cursor: default;
+}
+
+.card.matched {
+    background-color: #5b5699;
+    cursor: default;
+    color:aliceblue;
+}
+
+h1{
+    color: aliceblue;
+    font-size: 50px;
+}
+
+p{
+    color: aliceblue;
+    font-size: 30px;
+}
